@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 2305 · **Open PRs**: 0 · **Closed issues**: 1203 · **Open issues**: 13 · **Commits**: 3272
+- **Releases**: 72 · **Merged PRs**: 2306 · **Open PRs**: 0 · **Closed issues**: 1203 · **Open issues**: 13 · **Commits**: 3273
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 22 | 0 | 2 | 3 | 17 |
-| last60d | 2026-10-01 | 1 | 56 | 0 | 6 | 4 | 48 |
-| 90d | 2026-09-01 | 2 | 90 | 0 | 13 | 4 | 87 |
-| last180d | 2026-06-03 | 5 | 194 | 0 | 26 | 6 | 199 |
-| 360d | 2025-12-05 | 9 | 261 | 0 | 44 | 6 | 276 |
-| last720d | 2024-12-10 | 14 | 632 | 0 | 103 | 6 | 682 |
+| 30d | 2026-11-01 | 1 | 22 | 0 | 1 | 3 | 18 |
+| last60d | 2026-10-02 | 1 | 55 | 0 | 6 | 4 | 49 |
+| 90d | 2026-09-02 | 2 | 89 | 0 | 13 | 4 | 88 |
+| last180d | 2026-06-04 | 5 | 195 | 0 | 26 | 6 | 200 |
+| 360d | 2025-12-06 | 9 | 262 | 0 | 44 | 6 | 277 |
+| last720d | 2024-12-11 | 14 | 624 | 0 | 101 | 6 | 683 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:06:56Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:36:01Z._
