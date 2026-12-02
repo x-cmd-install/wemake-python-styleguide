@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,954 · **Forks**: 441 · **Open issues**: 1,216 · **Contributors**: 236
+- **Stars**: 2,956 · **Forks**: 441 · **Open issues**: 1,216 · **Contributors**: 236
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 22 | 0 | 1 | 3 | 18 |
-| last60d | 2026-10-02 | 1 | 55 | 0 | 6 | 4 | 49 |
-| 90d | 2026-09-02 | 2 | 89 | 0 | 13 | 4 | 88 |
-| last180d | 2026-06-04 | 5 | 195 | 0 | 26 | 6 | 200 |
-| 360d | 2025-12-06 | 9 | 262 | 0 | 44 | 6 | 277 |
-| last720d | 2024-12-11 | 14 | 624 | 0 | 101 | 6 | 683 |
+| 30d | 2026-11-02 | 1 | 21 | 0 | 1 | 3 | 18 |
+| last60d | 2026-10-03 | 1 | 54 | 0 | 5 | 4 | 49 |
+| 90d | 2026-09-03 | 2 | 88 | 0 | 12 | 4 | 88 |
+| last180d | 2026-06-05 | 5 | 194 | 0 | 26 | 6 | 200 |
+| 360d | 2025-12-07 | 9 | 262 | 0 | 44 | 6 | 277 |
+| last720d | 2024-12-12 | 14 | 612 | 0 | 101 | 6 | 674 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:36:01Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:11:02Z._
