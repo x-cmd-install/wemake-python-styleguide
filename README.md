@@ -14,13 +14,13 @@ x install wemake-python-styleguide
 
 ## Code insight
 
-Total: **50,381** lines of code across **458** files in the top 5 languages.
+Total: **50,459** lines of code across **459** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 48,795 | 555 | 7,531 | 416 |
+| Python | 48,870 | 555 | 7,538 | 417 |
 | ReStructuredText | 1,075 | 0 | 503 | 38 |
-| Toml | 250 | 26 | 30 | 1 |
+| Toml | 253 | 26 | 30 | 1 |
 | Svg | 85 | 1 | 1 | 2 |
 | Sh | 48 | 17 | 8 | 1 |
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.9.0` (2026-11-18)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 2,956 · **Forks**: 441 · **Open issues**: 1,216 · **Contributors**: 236
+- **Stars**: 2,956 · **Forks**: 441 · **Open issues**: 1,217 · **Contributors**: 236
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 2306 · **Open PRs**: 0 · **Closed issues**: 1203 · **Open issues**: 13 · **Commits**: 3273
+- **Releases**: 72 · **Merged PRs**: 2307 · **Open PRs**: 0 · **Closed issues**: 1204 · **Open issues**: 13 · **Commits**: 3274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 19 | 0 | 1 | 3 | 18 |
-| last60d | 2026-10-05 | 1 | 51 | 0 | 5 | 4 | 49 |
-| 90d | 2026-09-05 | 2 | 87 | 0 | 12 | 4 | 88 |
-| last180d | 2026-06-07 | 5 | 194 | 0 | 26 | 6 | 200 |
-| 360d | 2025-12-09 | 9 | 261 | 0 | 44 | 6 | 277 |
-| last720d | 2024-12-14 | 14 | 593 | 0 | 100 | 6 | 643 |
+| 30d | 2026-11-05 | 1 | 19 | 0 | 2 | 3 | 19 |
+| last60d | 2026-10-06 | 1 | 50 | 0 | 5 | 4 | 50 |
+| 90d | 2026-09-06 | 2 | 88 | 0 | 13 | 4 | 89 |
+| last180d | 2026-06-08 | 5 | 193 | 0 | 27 | 6 | 201 |
+| 360d | 2025-12-10 | 9 | 262 | 0 | 43 | 6 | 278 |
+| last720d | 2024-12-15 | 14 | 587 | 0 | 101 | 6 | 641 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:16:09Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:38:30Z._
