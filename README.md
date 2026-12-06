@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 19 | 0 | 2 | 3 | 19 |
-| last60d | 2026-10-06 | 1 | 50 | 0 | 5 | 4 | 50 |
-| 90d | 2026-09-06 | 2 | 88 | 0 | 13 | 4 | 89 |
-| last180d | 2026-06-08 | 5 | 193 | 0 | 27 | 6 | 201 |
-| 360d | 2025-12-10 | 9 | 262 | 0 | 43 | 6 | 278 |
-| last720d | 2024-12-15 | 14 | 587 | 0 | 101 | 6 | 641 |
+| 30d | 2026-11-06 | 1 | 18 | 0 | 2 | 3 | 0 |
+| last60d | 2026-10-07 | 1 | 49 | 0 | 5 | 4 | 0 |
+| 90d | 2026-09-07 | 2 | 84 | 0 | 13 | 4 | 0 |
+| last180d | 2026-06-09 | 5 | 192 | 0 | 27 | 6 | 0 |
+| 360d | 2025-12-11 | 9 | 261 | 0 | 43 | 6 | 0 |
+| last720d | 2024-12-16 | 14 | 579 | 0 | 101 | 6 | 631 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:38:30Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:40:17Z._
