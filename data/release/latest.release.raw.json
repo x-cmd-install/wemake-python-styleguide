@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/releases/449894251",
-  "assets_url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/releases/449894251/assets",
-  "upload_url": "https://uploads.github.com/repos/wemake-services/wemake-python-styleguide/releases/449894251/assets{?name,label}",
-  "html_url": "https://github.com/wemake-services/wemake-python-styleguide/releases/tag/1.9.0",
-  "id": 449894251,
+  "url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/releases/481482288",
+  "assets_url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/releases/481482288/assets",
+  "upload_url": "https://uploads.github.com/repos/wemake-services/wemake-python-styleguide/releases/481482288/assets{?name,label}",
+  "html_url": "https://github.com/wemake-services/wemake-python-styleguide/releases/tag/1.9.1",
+  "id": 481482288,
   "author": {
     "login": "sobolevn",
     "id": 4660275,
@@ -25,21 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOB20joc4a0Ndr",
-  "tag_name": "1.9.0",
+  "node_id": "RE_kwDOB20joc4cstYw",
+  "tag_name": "1.9.1",
   "target_commitish": "master",
-  "name": "Version 1.9.0",
+  "name": "1.9.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-18T11:30:59Z",
-  "updated_at": "2026-12-12T17:40:36Z",
-  "published_at": "2026-11-18T11:32:50Z",
+  "created_at": "2026-12-14T10:44:37Z",
+  "updated_at": "2026-12-14T10:46:10Z",
+  "published_at": "2026-12-14T10:46:10Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/tarball/1.9.0",
-  "zipball_url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/zipball/1.9.0",
-  "body": "## What's Changed\r\n\r\n### Features\r\n\r\n- Adds `WPS484`: forbid strings that look like docstrings\r\n  but document nothing, #3808\r\n- Adds `WPS367`: forbid using ``#:`` comments, #3823\r\n- Adds `yes` to banned names in `WPS110`, #3845\r\n- Extends `WPS617` to support checking `lambda` values assigned\r\n  via tuple unpacking, #3863\r\n- `WPS237` now forbids nested replacement fields\r\n  in format specifiers, like `{value:{spec}}`, #3888\r\n- Disallows `__lazy_modules__` as module metadata, #3891\r\n\r\n### Bugfixes\r\n\r\n- Fixes `WPS237` reporting single format specifiers\r\n  like `:b`, `:o`, `:d`, `:.2%`, `:.2g`, `:.2E` as too complex, #3888\r\n- Fixes `WPS237` reporting violation on the first string component\r\n  instead of the complex placeholder in implicitly concatenated\r\n  formatted strings, #3874\r\n- Fixes `WPS235`: ignore imports from `typing` and `typing_extensions`, #3824\r\n- Fixes `wps explain`: now we replace RST roles with readable plain text, #3787\r\n- Fixes the MCP server only starting from a repository checkout:\r\n  now it runs with `python -m wemake_python_styleguide.mcp`, #3859\r\n- Fixes the missing `[mcp]` extra hint breaking the MCP stdio protocol:\r\n  now it goes to `stderr`, #3859\r\n- Fixes `WPS221` counting literal parts of f-strings and t-strings one by one:\r\n  now each formatted part (`{...}` placeholder) counts as one\r\n  and all literal parts count as one in total, #3820\r\n\r\n### Misc\r\n\r\n- Bundles the `wps` agent skill inside the Python package\r\n  for Library Skills discovery, #3843\r\n- Adds `typing-extensions` as a direct dependency, #3849\r\n\r\n## New Contributors\r\n* @Tejaraju0 made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3826\r\n* @bernalalexis-try made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3822\r\n* @vishaalinimanikandan made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3837\r\n* @skatromb made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3845\r\n* @3oFiz4 made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3882\r\n* @mccalpink made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3889\r\n* @nibirietz made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3891\r\n\r\n**Full Changelog**: https://github.com/wemake-services/wemake-python-styleguide/compare/1.8.1...1.9.0",
-  "mentions_count": 7
+  "tarball_url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/tarball/1.9.1",
+  "zipball_url": "https://api.github.com/repos/wemake-services/wemake-python-styleguide/zipball/1.9.1",
+  "body": "## What's Changed\r\n\r\n### Bugfixes\r\n\r\n- Fixes `WPS484` false positive on docstrings\r\n  for type aliases defined in `if` / `else`, #3895\r\n- Fixes `WPS367` false positive\r\n  for a comment starting with a space, #3911\r\n\r\n\r\n**Full Changelog**: https://github.com/wemake-services/wemake-python-styleguide/compare/1.9.0...1.9.1"
 }
