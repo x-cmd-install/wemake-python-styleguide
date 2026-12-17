@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,968 · **Forks**: 445 · **Open issues**: 1,218 · **Contributors**: 236
+- **Stars**: 2,969 · **Forks**: 445 · **Open issues**: 1,218 · **Contributors**: 236
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 2315 · **Open PRs**: 3 · **Closed issues**: 1205 · **Open issues**: 13 · **Commits**: 3282
+- **Releases**: 73 · **Merged PRs**: 2315 · **Open PRs**: 4 · **Closed issues**: 1205 · **Open issues**: 13 · **Commits**: 3282
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 20 | 3 | 3 | 3 | 14 |
-| last60d | 2026-10-16 | 2 | 45 | 3 | 5 | 3 | 42 |
-| 90d | 2026-09-16 | 2 | 83 | 3 | 11 | 4 | 82 |
-| last180d | 2026-06-18 | 6 | 194 | 3 | 28 | 6 | 196 |
-| 360d | 2025-12-20 | 10 | 265 | 3 | 42 | 6 | 278 |
-| last720d | 2024-12-25 | 15 | 541 | 3 | 93 | 6 | 588 |
+| 30d | 2026-11-17 | 2 | 18 | 4 | 2 | 2 | 14 |
+| last60d | 2026-10-18 | 2 | 44 | 4 | 5 | 3 | 42 |
+| 90d | 2026-09-18 | 2 | 83 | 4 | 11 | 4 | 82 |
+| last180d | 2026-06-20 | 6 | 193 | 4 | 27 | 6 | 196 |
+| 360d | 2025-12-22 | 10 | 262 | 4 | 42 | 6 | 278 |
+| last720d | 2024-12-27 | 15 | 532 | 4 | 90 | 6 | 571 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:35:09Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T11:03:39Z._
