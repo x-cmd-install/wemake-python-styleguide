@@ -1,0 +1,163 @@
+about:
+  description: "The strictest and most opinionated python linter ever!"
+  license: MIT
+  homepage: https://wemake-python-styleguide.rtfd.io
+  head: c5ace50
+  archived: false
+  latestVersion: "1.9.1"
+  latestRelease: "1.9.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T07:23:50Z
+timeline:
+  created: 2018-03-09
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-14
+  lastRelease: 2026-12-14
+  lastPrerelease: 
+popularity:
+  star: 2971
+  watcher: 28
+  fork: 445
+  release: 73
+  contributor: 236
+  pullRequest: 2697
+  issue: 1218
+language:
+  Python: 1373573
+  Shell: 2490
+  Dockerfile: 1362
+  Makefile: 1047
+totalBytes: 1378472
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 1
+    mergedPR: 15
+    openPR: 4
+    closedIssue: 1
+    openIssue: 1
+    commit: 15
+  last60d:
+    since: 2026-10-26
+    release: 2
+    mergedPR: 37
+    openPR: 4
+    closedIssue: 4
+    openIssue: 3
+    commit: 37
+  last90d:
+    since: 2026-09-26
+    release: 2
+    mergedPR: 77
+    openPR: 4
+    closedIssue: 9
+    openIssue: 4
+    commit: 78
+  last180d:
+    since: 2026-06-28
+    release: 6
+    mergedPR: 187
+    openPR: 4
+    closedIssue: 27
+    openIssue: 6
+    commit: 189
+  last360d:
+    since: 2025-12-30
+    release: 9
+    mergedPR: 264
+    openPR: 4
+    closedIssue: 42
+    openIssue: 6
+    commit: 279
+  last720d:
+    since: 2025-01-04
+    release: 14
+    mergedPR: 522
+    openPR: 4
+    closedIssue: 89
+    openIssue: 6
+    commit: 557
+total:
+  release: 73
+  mergedPR: 2318
+  openPR: 4
+  closedIssue: 1205
+  openIssue: 13
+  commit: 3285
+---
+path: /home/runner/.x-repo/github.com/wemake-services/wemake-python-styleguide
+collectedAt: 2026-12-25T07:23:53Z
+loc:
+  Python:
+    code: 48890
+    comments: 555
+    blanks: 7542
+    files: 417
+  ReStructuredText:
+    code: 1075
+    comments: 0
+    blanks: 503
+    files: 38
+  Toml:
+    code: 252
+    comments: 26
+    blanks: 30
+    files: 1
+  Svg:
+    code: 85
+    comments: 1
+    blanks: 1
+    files: 2
+  Sh:
+    code: 48
+    comments: 17
+    blanks: 8
+    files: 1
+  Makefile:
+    code: 41
+    comments: 6
+    blanks: 10
+    files: 2
+  Yaml:
+    code: 38
+    comments: 4
+    blanks: 2
+    files: 1
+  ForgeConfig:
+    code: 25
+    comments: 26
+    blanks: 9
+    files: 2
+  Dockerfile:
+    code: 13
+    comments: 19
+    blanks: 6
+    files: 1
+  Jupyter:
+    code: 7
+    comments: 2
+    blanks: 0
+    files: 1
+  Json:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1780
+    blanks: 644
+    files: 3
+  Text:
+    code: 0
+    comments: 461
+    blanks: 0
+    files: 1
+total:
+  code: 50505
+  comments: 2899
+  blanks: 8755
+  files: 471
+---
+
+---
