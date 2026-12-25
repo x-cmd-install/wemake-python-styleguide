@@ -24,16 +24,6 @@ Total: **50,478** lines of code across **459** files in the top 5 languages.
 | Svg | 85 | 1 | 1 | 2 |
 | Sh | 48 | 17 | 8 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.3 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/wemake-services/wemake-python-styleguide>
@@ -43,7 +33,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.9.1` (2026-12-14)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
@@ -51,18 +41,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 2317 · **Open PRs**: 3 · **Closed issues**: 1205 · **Open issues**: 13 · **Commits**: 3284
+- **Releases**: 73 · **Merged PRs**: 2318 · **Open PRs**: 4 · **Closed issues**: 1205 · **Open issues**: 13 · **Commits**: 3285
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 14 | 3 | 1 | 2 | 14 |
-| last60d | 2026-10-25 | 2 | 38 | 3 | 4 | 3 | 36 |
-| 90d | 2026-09-25 | 2 | 76 | 3 | 9 | 4 | 77 |
-| last180d | 2026-06-27 | 6 | 186 | 3 | 27 | 6 | 188 |
-| 360d | 2025-12-29 | 9 | 263 | 3 | 42 | 6 | 278 |
-| last720d | 2025-01-03 | 14 | 523 | 3 | 89 | 6 | 561 |
+| 30d | 2026-11-25 | 1 | 15 | 4 | 1 | 1 | 15 |
+| last60d | 2026-10-26 | 2 | 37 | 4 | 4 | 3 | 37 |
+| 90d | 2026-09-26 | 2 | 77 | 4 | 9 | 4 | 78 |
+| last180d | 2026-06-28 | 6 | 187 | 4 | 27 | 6 | 189 |
+| 360d | 2025-12-30 | 9 | 264 | 4 | 42 | 6 | 279 |
+| last720d | 2025-01-04 | 14 | 522 | 4 | 89 | 6 | 557 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:17:55Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:01Z._
