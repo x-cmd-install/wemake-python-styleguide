@@ -14,11 +14,11 @@ x install wemake-python-styleguide
 
 ## Code insight
 
-Total: **50,478** lines of code across **459** files in the top 5 languages.
+Total: **50,512** lines of code across **460** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 48,890 | 555 | 7,542 | 417 |
+| Python | 48,924 | 555 | 7,554 | 418 |
 | ReStructuredText | 1,075 | 0 | 503 | 38 |
 | Toml | 252 | 26 | 30 | 1 |
 | Svg | 85 | 1 | 1 | 2 |
@@ -37,22 +37,22 @@ Total: **50,478** lines of code across **459** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,971 · **Forks**: 445 · **Open issues**: 1,218 · **Contributors**: 236
+- **Stars**: 2,972 · **Forks**: 446 · **Open issues**: 1,218 · **Contributors**: 236
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 2318 · **Open PRs**: 4 · **Closed issues**: 1205 · **Open issues**: 13 · **Commits**: 3285
+- **Releases**: 73 · **Merged PRs**: 2320 · **Open PRs**: 2 · **Closed issues**: 1206 · **Open issues**: 12 · **Commits**: 3287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 15 | 4 | 1 | 1 | 15 |
-| last60d | 2026-10-26 | 2 | 37 | 4 | 4 | 3 | 37 |
-| 90d | 2026-09-26 | 2 | 77 | 4 | 9 | 4 | 78 |
-| last180d | 2026-06-28 | 6 | 187 | 4 | 27 | 6 | 189 |
-| 360d | 2025-12-30 | 9 | 264 | 4 | 42 | 6 | 279 |
-| last720d | 2025-01-04 | 14 | 522 | 4 | 89 | 6 | 557 |
+| 30d | 2026-11-26 | 1 | 17 | 2 | 2 | 0 | 17 |
+| last60d | 2026-10-27 | 2 | 39 | 2 | 5 | 2 | 39 |
+| 90d | 2026-09-27 | 2 | 79 | 2 | 9 | 3 | 80 |
+| last180d | 2026-06-29 | 6 | 184 | 2 | 28 | 5 | 191 |
+| 360d | 2025-12-31 | 9 | 266 | 2 | 43 | 5 | 281 |
+| last720d | 2025-01-05 | 14 | 523 | 2 | 90 | 5 | 557 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:01Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T07:00:50Z._
