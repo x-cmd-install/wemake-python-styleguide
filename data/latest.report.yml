@@ -2,12 +2,12 @@ about:
   description: "The strictest and most opinionated python linter ever!"
   license: MIT
   homepage: https://wemake-python-styleguide.rtfd.io
-  head: c5ace50
+  head: 9530704
   archived: false
   latestVersion: "1.9.1"
   latestRelease: "1.9.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T07:23:50Z
+  collectedAt: 2026-12-26T07:00:37Z
 timeline:
   created: 2018-03-09
   lastCommit: 2026-12-25
@@ -15,84 +15,84 @@ timeline:
   lastRelease: 2026-12-14
   lastPrerelease: 
 popularity:
-  star: 2971
+  star: 2972
   watcher: 28
-  fork: 445
+  fork: 446
   release: 73
   contributor: 236
   pullRequest: 2697
   issue: 1218
 language:
-  Python: 1373573
+  Python: 1374670
   Shell: 2490
   Dockerfile: 1362
   Makefile: 1047
-totalBytes: 1378472
+totalBytes: 1379569
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 1
-    mergedPR: 15
-    openPR: 4
-    closedIssue: 1
-    openIssue: 1
-    commit: 15
+    mergedPR: 17
+    openPR: 2
+    closedIssue: 2
+    openIssue: 0
+    commit: 17
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 2
-    mergedPR: 37
-    openPR: 4
-    closedIssue: 4
-    openIssue: 3
-    commit: 37
+    mergedPR: 39
+    openPR: 2
+    closedIssue: 5
+    openIssue: 2
+    commit: 39
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 2
-    mergedPR: 77
-    openPR: 4
+    mergedPR: 79
+    openPR: 2
     closedIssue: 9
-    openIssue: 4
-    commit: 78
+    openIssue: 3
+    commit: 80
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 6
-    mergedPR: 187
-    openPR: 4
-    closedIssue: 27
-    openIssue: 6
-    commit: 189
+    mergedPR: 184
+    openPR: 2
+    closedIssue: 28
+    openIssue: 5
+    commit: 191
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 9
-    mergedPR: 264
-    openPR: 4
-    closedIssue: 42
-    openIssue: 6
-    commit: 279
+    mergedPR: 266
+    openPR: 2
+    closedIssue: 43
+    openIssue: 5
+    commit: 281
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 14
-    mergedPR: 522
-    openPR: 4
-    closedIssue: 89
-    openIssue: 6
+    mergedPR: 523
+    openPR: 2
+    closedIssue: 90
+    openIssue: 5
     commit: 557
 total:
   release: 73
-  mergedPR: 2318
-  openPR: 4
-  closedIssue: 1205
-  openIssue: 13
-  commit: 3285
+  mergedPR: 2320
+  openPR: 2
+  closedIssue: 1206
+  openIssue: 12
+  commit: 3287
 ---
 path: /home/runner/.x-repo/github.com/wemake-services/wemake-python-styleguide
-collectedAt: 2026-12-25T07:23:53Z
+collectedAt: 2026-12-26T07:00:42Z
 loc:
   Python:
-    code: 48890
+    code: 48924
     comments: 555
-    blanks: 7542
-    files: 417
+    blanks: 7554
+    files: 418
   ReStructuredText:
     code: 1075
     comments: 0
@@ -145,8 +145,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1780
-    blanks: 644
+    comments: 1783
+    blanks: 647
     files: 3
   Text:
     code: 0
@@ -154,10 +154,10 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 50505
-  comments: 2899
-  blanks: 8755
-  files: 471
+  code: 50539
+  comments: 2902
+  blanks: 8770
+  files: 472
 ---
 
 ---
