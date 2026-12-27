@@ -47,12 +47,12 @@ Total: **50,512** lines of code across **460** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 17 | 2 | 2 | 0 | 17 |
-| last60d | 2026-10-27 | 2 | 39 | 2 | 5 | 2 | 39 |
-| 90d | 2026-09-27 | 2 | 79 | 2 | 9 | 3 | 80 |
-| last180d | 2026-06-29 | 6 | 184 | 2 | 28 | 5 | 191 |
-| 360d | 2025-12-31 | 9 | 266 | 2 | 43 | 5 | 281 |
-| last720d | 2025-01-05 | 14 | 523 | 2 | 90 | 5 | 557 |
+| 30d | 2026-11-27 | 1 | 16 | 2 | 2 | 0 | 17 |
+| last60d | 2026-10-28 | 2 | 38 | 2 | 5 | 2 | 39 |
+| 90d | 2026-09-28 | 2 | 78 | 2 | 9 | 3 | 80 |
+| last180d | 2026-06-30 | 6 | 183 | 2 | 27 | 5 | 191 |
+| 360d | 2026-01-01 | 9 | 266 | 2 | 43 | 5 | 281 |
+| last720d | 2025-01-06 | 14 | 520 | 2 | 90 | 5 | 557 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:00:50Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:54:19Z._
