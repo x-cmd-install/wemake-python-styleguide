@@ -24,6 +24,16 @@ x install wemake-python-styleguide
 | Svg | 85 | 1 | 1 | 2 |
 | Sh | 48 | 17 | 8 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.5 / 10**
+
+评分最低的几项:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/wemake-services/wemake-python-styleguide>
@@ -41,18 +51,18 @@ x install wemake-python-styleguide
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 2320 · **开放 PR**: 2 · **已关闭 issue**: 1206 · **开放 issue**: 12 · **提交数**: 3287
+- **发布数**: 73 · **已合并 PR**: 2320 · **开放 PR**: 3 · **已关闭 issue**: 1206 · **开放 issue**: 12 · **提交数**: 3287
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 16 | 2 | 2 | 0 | 17 |
-| last60d | 2026-10-28 | 2 | 38 | 2 | 5 | 2 | 39 |
-| 90d | 2026-09-28 | 2 | 78 | 2 | 9 | 3 | 80 |
-| last180d | 2026-06-30 | 6 | 183 | 2 | 27 | 5 | 191 |
-| 360d | 2026-01-01 | 9 | 266 | 2 | 43 | 5 | 281 |
-| last720d | 2025-01-06 | 14 | 520 | 2 | 90 | 5 | 557 |
+| 30d | 2026-11-28 | 1 | 16 | 3 | 2 | 0 | 14 |
+| last60d | 2026-10-29 | 2 | 38 | 3 | 5 | 2 | 34 |
+| 90d | 2026-09-29 | 2 | 77 | 3 | 9 | 3 | 68 |
+| last180d | 2026-07-01 | 6 | 180 | 3 | 27 | 4 | 178 |
+| 360d | 2026-01-02 | 9 | 265 | 3 | 43 | 5 | 279 |
+| last720d | 2025-01-07 | 14 | 518 | 3 | 90 | 5 | 552 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ wemake-python-styleguide 的安装元数据由 [x-cmd/install](https://github.co
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:54:21Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:43:45Z._

@@ -24,6 +24,16 @@ Total: **50,512** lines of code across **460** files in the top 5 languages.
 | Svg | 85 | 1 | 1 | 2 |
 | Sh | 48 | 17 | 8 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.5 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/wemake-services/wemake-python-styleguide>
@@ -41,18 +51,18 @@ Total: **50,512** lines of code across **460** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 2320 · **Open PRs**: 2 · **Closed issues**: 1206 · **Open issues**: 12 · **Commits**: 3287
+- **Releases**: 73 · **Merged PRs**: 2320 · **Open PRs**: 3 · **Closed issues**: 1206 · **Open issues**: 12 · **Commits**: 3287
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 16 | 2 | 2 | 0 | 17 |
-| last60d | 2026-10-28 | 2 | 38 | 2 | 5 | 2 | 39 |
-| 90d | 2026-09-28 | 2 | 78 | 2 | 9 | 3 | 80 |
-| last180d | 2026-06-30 | 6 | 183 | 2 | 27 | 5 | 191 |
-| 360d | 2026-01-01 | 9 | 266 | 2 | 43 | 5 | 281 |
-| last720d | 2025-01-06 | 14 | 520 | 2 | 90 | 5 | 557 |
+| 30d | 2026-11-28 | 1 | 16 | 3 | 2 | 0 | 14 |
+| last60d | 2026-10-29 | 2 | 38 | 3 | 5 | 2 | 34 |
+| 90d | 2026-09-29 | 2 | 77 | 3 | 9 | 3 | 68 |
+| last180d | 2026-07-01 | 6 | 180 | 3 | 27 | 4 | 178 |
+| 360d | 2026-01-02 | 9 | 265 | 3 | 43 | 5 | 279 |
+| last720d | 2025-01-07 | 14 | 518 | 3 | 90 | 5 | 552 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for wemake-python-styleguide lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:54:19Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:44Z._
