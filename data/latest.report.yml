@@ -7,7 +7,7 @@ about:
   latestVersion: "1.9.1"
   latestRelease: "1.9.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:02:08Z
+  collectedAt: 2027-01-02T07:34:44Z
 timeline:
   created: 2018-03-09
   lastCommit: 2026-12-31
@@ -30,7 +30,7 @@ language:
 totalBytes: 1379569
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
     mergedPR: 18
     openPR: 2
@@ -38,15 +38,15 @@ recent:
     openIssue: 0
     commit: 18
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
-    mergedPR: 39
+    mergedPR: 38
     openPR: 2
     closedIssue: 4
     openIssue: 2
     commit: 38
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 72
     openPR: 2
@@ -54,15 +54,15 @@ recent:
     openIssue: 3
     commit: 72
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
-    mergedPR: 176
+    mergedPR: 173
     openPR: 2
-    closedIssue: 25
+    closedIssue: 24
     openIssue: 4
     commit: 182
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 9
     mergedPR: 268
     openPR: 2
@@ -70,7 +70,7 @@ recent:
     openIssue: 5
     commit: 283
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 14
     mergedPR: 518
     openPR: 2
@@ -86,7 +86,7 @@ total:
   commit: 3291
 ---
 path: /home/runner/.x-repo/github.com/wemake-services/wemake-python-styleguide
-collectedAt: 2027-01-01T08:02:19Z
+collectedAt: 2027-01-02T07:34:47Z
 loc:
   Python:
     code: 48924
